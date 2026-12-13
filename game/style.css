@@ -1,0 +1,23 @@
+/* Ember Banner — page shell. The game itself is painted on one canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; min-height: 100%;
+  background: radial-gradient(1200px 700px at 50% 30%, #2b1d33 0%, #171021 55%, #0d0916 100%);
+  color: #f3e9d2;
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage {
+  min-height: 100vh;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 10px; padding: 14px;
+}
+#board {
+  width: min(1280px, 98vw);
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 1px rgba(243,201,105,.35), 0 0 90px rgba(255,138,61,.12);
+  cursor: pointer;
+  background: #1c1428;
+}
+#hint { font-size: 14px; letter-spacing: .04em; color: #cdbb96; text-align: center; }
+#hint b { color: #ffd98a; }
